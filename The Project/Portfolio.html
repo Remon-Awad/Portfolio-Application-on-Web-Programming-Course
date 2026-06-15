@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+
+  <!-- For Mobile & Responsive-->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Remon's Portfolio</title>
+
+  <!--Linking icons for <a> from outside-->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+  <!-- CSS File -->
+  <link rel="stylesheet" href="Portfolio Style.css">
+
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+</head>
+
+<body>
+  <!--Navbar-->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark ">
+    <div class="container">
+
+      <a class="navbar-brand" href="#">Rêmøñ Ãŵãđ</a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          
+
+          <li class="nav-item">
+            <a class="nav-link" href="#home">Home</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#about">About</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#projects">Projects</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#contact">Contact</a>
+          </li>
+
+        </ul>
+      </div>
+
+    </div>
+  </nav>
+
+  <!--Hero Section-->
+  <section id="home" class="bg-dark text-white text-center p-5">
+    <div class="container">
+
+      <h1 class="display-4">Hello, I'm Remon</h1>
+      <p class="lead">Problem Solver & Front-End Developer</p>
+
+      <a href="#projects" class="btn btn-primary mt-3">View My Work</a>
+
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="p-5">
+    <div class="container">
+
+      <h2 class="text-center mb-4">About Me</h2>
+
+      <p class="text-center">
+        I'm a Computer Science student passionate about Web Development and Problem Solving with C++.
+        I enjoy building clean and simple websites using HTML, CSS, and Bootstrap.
+      </p>
+
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="p-5 bg-light">
+    <div class="container">
+
+      <h2 class="text-center mb-5">My Projects</h2>
+
+      <div class="row">
+
+        <!-- Card 1 -->
+        <div class="col-md-4 mb-4">
+          <div class="card h-100 shadow-sm text-center p-4">
+
+            <div class="card-body">
+              <h5 class="card-title fw-bold">Landing Page</h5>
+
+              <p class="card-text">
+                Simple responsive landing page built using HTML & CSS with clean design.
+              </p>
+
+              <p class="text-muted small">HTML • CSS • Bootstrap</p>
+
+              <a href="#" class="btn btn-outline-dark btn-sm mt-2">View Project</a>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="col-md-4 mb-4">
+          <div class="card h-100 shadow-sm text-center p-4">
+
+            <div class="card-body">
+              <h5 class="card-title fw-bold">NTI-Final Project</h5>
+
+              <p class="card-text">
+                Hospital Management System as a final project using OOP in Python.
+              </p>
+
+              <p class="text-muted small">OOP with Python</p>
+
+              <a href="#" class="btn btn-outline-dark btn-sm mt-2">View Project</a>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="col-md-4 mb-4">
+          <div class="card h-100 shadow-sm text-center p-4">
+
+            <div class="card-body">
+              <h5 class="card-title fw-bold">NTI-Guess The Correct Number</h5>
+
+              <p class="card-text">
+                Guess The Correct Number Game as an application to Python basics.
+              </p>
+
+              <p class="text-muted small">Python</p>
+
+              <a href="#" class="btn btn-outline-dark btn-sm mt-2">View Project</a>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!--Contact Section-->
+  <section id="contact" class="p-5 bg-dark text-white">
+    <div class="container">
+
+      <h2 class="text-center mb-4">Contact Me</h2>
+
+      <div class="row justify-content-center">
+        <div class="col-md-6">
+
+          <form>
+            <div class="mb-3">
+              <input type="text" class="form-control" placeholder="Your Name">
+            </div>
+
+            <div class="mb-3">
+              <input type="email" class="form-control" placeholder="Your Email">
+            </div>
+
+            <div class="mb-3">
+              <textarea class="form-control" rows="4" placeholder="Your Message"></textarea>
+            </div>
+
+            <button class="btn btn-light w-100">Send Message</button>
+          </form>
+
+          <div class="text-center mt-4 social-links">
+
+            <a href="https://github.com/RemonAwad-Dev" target="_blank" class="me-3">
+              <i class="bi bi-github"></i>
+            </a>
+
+            <a href="https://www.linkedin.com/in/remon-awad-4083b535a" target="_blank" class="me-3">
+              <i class="bi bi-linkedin"></i>
+            </a>
+
+            <a href="mailto:re2006mo@gmail.com">
+              <i class="bi bi-envelope-fill"></i>
+            </a>
+
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+
+  <!--Footer-->
+  <footer class="bg-dark text-white text-center p-3">
+    <p class="mb-0">© 2026 Remon Awad | All Rights Reserved</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
